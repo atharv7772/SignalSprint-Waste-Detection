@@ -1,0 +1,4 @@
+torch==2.5.1
+torchvision==0.20.1
+pillow==11.3.0
+open_clip_torch==2.24.0
